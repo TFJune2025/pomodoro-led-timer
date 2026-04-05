@@ -1,5 +1,7 @@
 # LED Pomodoro Timer
 
+![LED Pomodoro Timer finished build](docs/img/final-full-cycle.jpg)
+
 A silent, highly visible Pomodoro timer built around an Arduino Mega-compatible board, a 30-LED layout, and a custom laser-cut enclosure designed in LightBurn.
 
 This version was created to support focused work, concentration, and regular off-screen breaks without using sound. The device replaces audio alerts with large, conspicuous LEDs to mark a 25-minute focus block followed by a 5-minute break block.
