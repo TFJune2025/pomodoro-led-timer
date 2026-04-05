@@ -114,8 +114,6 @@ docs/                      Technical documentation
 
 ![30-LED breadboard prototype](docs/img/prototype-breadboard-30-led.jpg)
 
-![Final completed focus state](docs/img/final-focus-complete.jpg)
-
 ## Documentation stance
 
 This repo treats the final firmware, the LightBurn enclosure file, the Fritzing wiring diagram, and the build photos as the governing project artifacts.
