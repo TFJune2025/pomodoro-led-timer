@@ -24,8 +24,10 @@
 - **1 × USB cable**  
   USB connection between the timer and the Power Bank 2200 power source.
 
-- **1 × Power Bank 2200 USB power bank** 
-  2200 mAh lithium-ion, rated input DC 5V / 800 mA, rated output DC 5V / 800 mA
-
 - **1 × laser-cut 3 mm MDF enclosure set**  
   Front and side panels cut from the LightBurn design.
+  
+- **1 × Power Bank 2200 USB power bank** 
+  2200 mAh lithium-ion, rated input DC 5V / 800 mA, rated output DC 5V / 800 mA
+  Reference images for this power bank are included in `docs/img/power-bank-front.jpg`, `docs/img/power-bank-side.jpg`, and `docs/img/power-bank-specs.jpg`.
+

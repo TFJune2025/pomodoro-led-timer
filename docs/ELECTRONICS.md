@@ -84,7 +84,7 @@ The sketch explicitly configures `D11` with `pinMode(buttonPin, INPUT)`, and `D1
 
 ## Power
 
-Normal portable use was powered by a **Power Bank 2200** USB battery pack rated for DC 5V / 800 mA output.
+Normal portable use was powered by a **Power Bank 2200** USB battery pack rated for DC 5V / 800 mA output. Supporting reference images for the power bank are included in `img/power-bank-front.jpg`, `img/power-bank-side.jpg`, and `img/power-bank-specs.jpg`.
 
 ## Wiring diagram reference
 

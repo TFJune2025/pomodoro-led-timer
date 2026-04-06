@@ -5,7 +5,7 @@ This repository includes the original project artifacts under clear, uniform nam
 - `firmware/pomodoro-led-timer-final.ino`
 - `hardware/lightburn/pomodoro-led-timer-enclosure.lbrn2`
 - `hardware/fritzing/pomodoro-led-timer-prototype.fzz`
-- prototype and finished-build photos in `docs/img`
+- prototype, finished-build, and power-source reference photos in `docs/img`
 
 ## Fritzing file
 

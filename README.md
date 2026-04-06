@@ -112,7 +112,24 @@ docs/                      Technical documentation
 
 ## Build photos
 
+![LED Pomodoro Timer finished build](docs/img/final-full-cycle.jpg)
+
+![Final completed focus phase](docs/img/final-focus-phase.jpg)
+
+![Final completed break phase](docs/img/final-break-phase.jpg)
+
+![Early breadboard prototype](docs/img/prototype-early-breadboard.jpg)
+
 ![30-LED breadboard prototype](docs/img/prototype-breadboard-30-led.jpg)
+
+![Corrugated case prototype and underside wiring](docs/img/internal-wiring.jpg)
+
+![Power bank front](docs/img/power-bank-front.jpg)
+
+![Power bank side](docs/img/power-bank-side.jpg)
+
+![Power bank specs](docs/img/power-bank-specs.jpg)
+
 
 ## Documentation stance
 

@@ -50,12 +50,15 @@ The LED face is arranged to make the timer readable at a glance:
 
 ## Photos included in this repo
 
+- `docs/img/final-full-cycle.jpg`
+- `docs/img/final-focus-phase.jpg`
+- `docs/img/final-break-phase.jpg`
 - `docs/img/prototype-breadboard-early.jpg`
 - `docs/img/prototype-breadboard-30-led.jpg`
-- `docs/img/final-focus-phase.jpg`
-- `docs/img/final-focus-complete.jpg`
-- `docs/img/final-break-phase.jpg`
 - `docs/img/internal-wiring.jpg`
+- `docs/img/power-bank-front.jpg`
+- `docs/img/power-bank-side.jpg`
+- `docs/img/power-bank-specs.jpg`
 
 ## Build character
 
